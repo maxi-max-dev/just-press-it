@@ -39,4 +39,4 @@ npm run build
 
 ## GitHub Pages
 
-`main` 分支的每次推送都会先执行 lint、状态机测试和静态构建，通过后再部署到 GitHub Pages。
+公开演示由通过 lint、状态机测试和静态构建后的 `gh-pages` 分支提供，源码保留在 `main` 分支。
